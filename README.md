@@ -34,14 +34,13 @@ I'm a Computer Science undergraduate at SKIT, Jaipur, graduating in 2028. I enjo
 
 ## 📂 Featured Projects
 
-### [Smart Education](https://github.com/raghavkhandelwal122005/Smart-Education)
-AI-powered educational ERP and intelligent chatbot system developed as a collaborative project.
+### 🎓 [Smart Education](https://github.com/raghavkhandelwal122005/Smart-Education)
+AI-powered educational ERP and intelligent chatbot system developed as a collaborative project to simplify academic management and student engagement.
 
-### Financial CRM & ERP
-A progressive web application combining financial-services CRM and internal business management workflows.
+### 👤 Face Recognition Attendance
+Computer vision-based attendance management system using facial recognition and OpenCV.
 
-### Face Recognition Attendance
-Computer vision-based system for automating attendance using facial recognition.
+
 
 ## 📫 Connect With Me
 
