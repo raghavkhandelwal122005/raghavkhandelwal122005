@@ -50,7 +50,7 @@ AI-powered facial recognition system that automates classroom attendance through
 
 **Tech Stack:** Python, FastAPI, InsightFace, ArcFace, PostgreSQL, SQLite
 
-[Source Code](https://github.com/raghavkhandelwal122005/smart-attendance-system) | [Live Demo](https://smart-attendance-system-three-nu.vercel.app)
+[Source Code](https://github.com/raghavkhandelwal122005/smart-attendance-system) 
 
 
 
